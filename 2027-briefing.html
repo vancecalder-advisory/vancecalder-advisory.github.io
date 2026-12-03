@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <!-- Google Analytics 4 Invisible Visitor Radar (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BPF4EY86CZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-BPF4EY86CZ', {
+      send_page_view: true,
+      cookie_flags: 'SameSite=None;Secure'
+    });
+    gtag('config', 'GTM-MWCPMGV3');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The 2027 Clinical Solvency Dossier | Vance &amp; Calder Advisory Group</title>
+  <meta name="description" content="Plain-English executive intelligence on the 2027 CMS Final Rules, Medicare fee schedule cuts, Modifier -25 payment reductions, B1/B2 add-ons, and OIG audit traps for independent physicians.">
+  <link rel="icon" type="image/png" href="/branding/favicon.png">
+  <link rel="shortcut icon" href="/branding/favicon.ico">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy-950: #030712;
+      --navy-900: #070F1E;
+      --navy-800: #0A1628;
+      --navy-700: #0F233D;
+      --slate-50: #F8FAFC;
+      --slate-100: #F1F5F9;
+      --slate-200: #E2E8F0;
+      --slate-300: #CBD5E1;
+      --slate-400: #94A3B8;
+      --slate-500: #64748B;
+      --slate-700: #334155;
+      --slate-900: #0F172A;
+      --emerald-500: #10B981;
+      --emerald-600: #059669;
+      --emerald-800: #064E3B;
+      --gold-500: #D4AF37;
+      --gold-600: #B45309;
+      --amber-500: #F59E0B;
+      --rose-500: #EF4444;
+      --rose-700: #B91C1C;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: #030712;
+      color: var(--slate-100);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Print Optimization */
+    @media print {
+      body { background: #FFFFFF !important; color: #0F172A !important; }
+      .no-print { display: none !important; }
+      .print-page { padding: 0 !important; max-width: 100% !important; }
+      .briefing-card { border: 1px solid #CBD5E1 !important; background: #FFFFFF !important; color: #0F172A !important; page-break-inside: avoid; margin-bottom: 16px !important; }
+      .status-pill { border: 1px solid #000 !important; color: #000 !important; }
+      h1, h2, h3 { color: #0F172A !important; }
+      p, li, td { color: #334155 !important; }
+    }
+
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    
+    /* Top Nav */
+    header {
+      background: rgba(7, 15, 30, 0.95);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+    .brand-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, #D4AF37 0%, #B45309 100%);
+      color: #030712;
+      font-size: 10px;
+      font-weight: 900;
+      padding: 3px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.06em;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 60px 0 40px;
+      text-align: center;
+      background: radial-gradient(circle at 50% 20%, rgba(16, 185, 129, 0.08) 0%, transparent 60%);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: #FCD34D;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 36px;
+      font-weight: 900;
+      color: #FFFFFF;
+      line-height: 1.25;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--slate-300);
+      max-width: 840px;
+      margin: 0 auto 30px;
+      line-height: 1.6;
+    }
+
+    /* Scan Grid */
+    .scan-card {
+      background: var(--navy-800);
+      border: 1.5px solid rgba(212, 175, 55, 0.3);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 40px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    }
+    .scan-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #D4AF37;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .scan-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    .scan-table th {
+      text-align: left;
+      padding: 10px 12px;
+      background: var(--navy-900);
+      color: var(--slate-400);
+      font-weight: 700;
+      border-bottom: 2px solid var(--slate-700);
+    }
+    .scan-table td {
+      padding: 12px;
+      border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+      vertical-align: top;
+    }
+
+    /* Status Pills */
+    .status-final {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid #10B981;
+      color: #34D399;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .status-audit {
+      display: inline-block;
+      background: rgba(239, 68, 68, 0.15);
+      border: 1px solid #EF4444;
+      color: #F87171;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .status-proposed {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid #F59E0B;
+      color: #FBBF24;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    /* Detailed Breakdown Cards */
+    .briefing-card {
+      background: var(--navy-800);
+      border: 1.5px solid var(--slate-700);
+      border-radius: 12px;
+      padding: 30px;
+      margin-bottom: 24px;
+      transition: all 0.2s;
+    }
+    .briefing-card:hover {
+      border-color: var(--gold-500);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 16px;
+      gap: 16px;
+    }
+    .card-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .plain-box {
+      background: rgba(15, 23, 42, 0.8);
+      border-left: 4px solid var(--gold-500);
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+      font-size: 14.5px;
+      color: var(--slate-200);
+    }
+    .plain-label {
+      font-size: 11px;
+      font-weight: 800;
+      color: #D4AF37;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+    }
+    .solution-box {
+      background: rgba(6, 78, 59, 0.35);
+      border: 1px solid #10B981;
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin-top: 14px;
+      font-size: 13.5px;
+      color: #D1FAE5;
+    }
+
+    /* Buttons */
+    .btn-gold {
+      background: linear-gradient(135deg, #D4AF37 0%, #B45309 100%);
+      color: #030712;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 10px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(212, 175, 55, 0.35);
+      transition: all 0.2s;
+    }
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid var(--slate-400);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 9px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    /* CTA Section */
+    .cta-banner {
+      background: linear-gradient(135deg, #0A1628 0%, #064E3B 100%);
+      border: 2px solid var(--gold-500);
+      border-radius: 14px;
+      padding: 44px;
+      text-align: center;
+      margin: 50px 0 80px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Nav -->
+  <header class="no-print">
+    <div class="container nav-inner">
+      <a href="/" class="brand-title">
+        Vance &amp; Calder Advisory Group
+        <span class="brand-badge">Regulatory Intel</span>
+      </a>
+      <div style="display: flex; gap: 12px; align-items: center;">
+        <button type="button" onclick="window.print()" class="btn-outline">
+          🖨️ Print 2-Page Executive Briefing
+        </button>
+        <a href="/clinical-coder.html" class="btn-gold">
+          🛡️ Test Drive Clinical Coder Pro™
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container print-page">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="eyebrow">
+        <span>⚖️ Executive Health Policy Telemetry &bull; November 30, 2026</span>
+      </div>
+      <h1>The 2027 Clinical Solvency Dossier</h1>
+      <p class="hero-sub">
+        <strong>What Independent Physicians, Specialty Surgeons &amp; Practice Administrators Must Know Before January 1st.</strong><br>
+        A 3-minute executive breakdown translating 1,200 pages of CMS Final Rules, OIG audit directives, and incoming fee reductions into plain, unvarnished business reality.
+      </p>
+      <div class="no-print" style="display: flex; justify-content: center; gap: 16px;">
+        <button type="button" onclick="window.print()" class="btn-gold" style="padding: 12px 24px; font-size: 14px;">
+          🖨️ Print PDF Summary (Drop on Doctor's Desk)
+        </button>
+        <a href="#breakdowns" class="btn-outline" style="padding: 12px 24px; font-size: 14px;">
+          ↓ Read the 6 Core Shifts
+        </a>
+      </div>
+    </section>
+
+    <!-- The 60-Second Scan Table -->
+    <section class="scan-card">
+      <div class="scan-title">
+        <span>⚡ Executive 60-Second Scan: Rock Solid Law vs. Active Audits</span>
+        <span style="font-size: 11px; color: var(--slate-400); text-transform: none; font-weight: 500;">Status as of November 30, 2026</span>
+      </div>
+      <table class="scan-table">
+        <thead>
+          <tr>
+            <th>Regulatory Issue</th>
+            <th>Legal Status</th>
+            <th>Financial Impact on Practice</th>
+            <th>The 5th-Grade Plain English Truth</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Medicare Conversion Cut</strong></td>
+            <td><span class="status-final">🟢 Final Rule (Jan 1)</span></td>
+            <td style="color: #F87171; font-weight: 700;">-2.31% Base Pay Cut</td>
+            <td>Medicare is paying less per patient visit across the board starting Jan 1. If you still pay 8% to a billing shop, your profit is wiped out.</td>
+          </tr>
+          <tr>
+            <td><strong>Same-Day E/M Haircut (Mod -25)</strong></td>
+            <td><span class="status-final">🟢 Final Rule (Jan 1)</span></td>
+            <td style="color: #F87171; font-weight: 700;">-80% Payment Reduction</td>
+            <td>If you examine a patient and do a minor procedure (injection, biopsy) the same day, payers will slash the lower service by 80% unless documentation is airtight.</td>
+          </tr>
+          <tr>
+            <td><strong>G2211 Replacement (B1/B2)</strong></td>
+            <td><span class="status-final">🟢 Final Rule (Jan 1)</span></td>
+            <td style="color: #34D399; font-weight: 700;">+16% to +32% Revenue Boost</td>
+            <td>Old G2211 is retired. Appending new Modifiers B1 (+16%) and B2 (+32%) for ongoing chronic care pays doctors extra. Use old codes and get denied.</td>
+          </tr>
+          <tr>
+            <td><strong>$2.2B HHS OIG Sepsis Trap</strong></td>
+            <td><span class="status-audit">🔴 Active OIG Audit</span></td>
+            <td style="color: #F87171; font-weight: 700;">Total Claim Recoupment</td>
+            <td>Coding "Sepsis" (A41.9) without documented acute organ failure (kidney/shock) is now flagged as False Claims upcoding. Feds are clawing back $2.2B.</td>
+          </tr>
+          <tr>
+            <td><strong>Outpatient Surgery Expansion</strong></td>
+            <td><span class="status-final">🟢 Final Rule (Jan 1)</span></td>
+            <td style="color: #34D399; font-weight: 700;">+618 New Surgical Codes</td>
+            <td>618 surgeries removed from hospital-only rules. Independent surgeons can now perform them in their own surgery centers and keep the massive facility fees.</td>
+          </tr>
+          <tr>
+            <td><strong>Medicare Set-Asides ($1.28B MSP)</strong></td>
+            <td><span class="status-final">🟢 Active Federal Law</span></td>
+            <td style="color: #FBBF24; font-weight: 700;">Frozen AR &amp; Denials</td>
+            <td>Treating settled injured workers? Bill Medicare primary by mistake and claims sit frozen for 120 days. CMS mandates billing the $82k set-aside account first.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Detailed Section Breakdowns -->
+    <div id="breakdowns">
+
+      <!-- Shift 1 -->
+      <div class="briefing-card">
+        <div class="card-header">
+          <div>
+            <div style="font-size: 11px; font-weight: 800; color: #D4AF37; text-transform: uppercase; letter-spacing: 0.08em;">Shift #1 &bull; Medicare Physician Fee Schedule</div>
+            <div class="card-title">1. The 2.31% Conversion Factor Cut: The Death of Percentage Billing</div>
+          </div>
+          <span class="status-final">🟢 Final Rule &bull; Law Jan 1, 2027</span>
+        </div>
+        <p style="font-size: 14.5px; color: var(--slate-300);">
+          CMS has officially finalized a <strong>2.31% across-the-board reduction</strong> to the Medicare conversion factor for non-qualifying APM clinicians (and 1.83% for qualifying clinicians), lowering base RVU reimbursement across every clinical specialty.
+        </p>
+        <div class="plain-box">
+          <div class="plain-label">The Plain English Translation (What it Means for Your Wallet):</div>
+          Medicare is paying less money for the exact same patient visits starting January 1st. In a clinic with $1.5M in Medicare billings, you lose over $34,000 off your top line overnight. If your clinic continues paying a third-party billing agency 6% to 9% of your gross cash, that combination of agency fees and federal cuts will erase your entire year-end physician take-home profit.
+        </div>
+        <div class="solution-box">
+          <strong>🛡️ The Vance &amp; Calder Operational Shield:</strong> Switching from an outsourced billing agency to in-house autonomous coding with Clinical Coder Pro™ eliminates the 6%–9% agency percentage extraction ($90,000–$135,000/yr saved). That instantly wipes out the 2.31% federal cut and gives the practice an immediate net +5% to +7% cash expansion.
+        </div>
+      </div>
+
+      <!-- Shift 2 -->
+      <div class="briefing-card">
+        <div class="card-header">
+          <div>
+            <div style="font-size: 11px; font-weight: 800; color: #D4AF37; text-transform: uppercase; letter-spacing: 0.08em;">Shift #2 &bull; Same-Day Procedures &amp; Evaluation</div>
+            <div class="card-title">2. The 80% Payment Haircut on Same-Day E/M Visits (Modifier -25)</div>
+          </div>
+          <span class="status-final">🟢 Final Rule &bull; Law Jan 1, 2027</span>
+        </div>
+        <p style="font-size: 14.5px; color: var(--slate-300);">
+          CMS finalized a policy subjecting certain separately identifiable Evaluation &amp; Management (E/M) visits billed with Modifier -25 on the same day as 0-day global minor procedures to an <strong>80% payment reduction on the lower-valued service</strong>.
+        </p>
+        <div class="plain-box">
+          <div class="plain-label">The Plain English Translation:</div>
+          If an orthopedic surgeon examines an established patient (99214) and administers a cortisone knee injection (20610) on the same day, or a dermatologist examines a rash and biopsies a lesion, payers will automatically dock the lower service by 80% unless clinical notes definitively prove that the evaluation went far beyond the routine pre-procedure checkup.
+        </div>
+        <div class="solution-box">
+          <strong>🛡️ The Vance &amp; Calder Operational Shield:</strong> Clinical Coder Pro™ mathematically structures the encounter in real time, validating that independent clinical decision making (MDM) is documented to satisfy NCCI Column 1/2 criteria before claim assembly—preventing the automated 80% haircut and defending the full payment.
+        </div>
+      </div>
+
+      <!-- Shift 3 -->
+      <div class="briefing-card">
+        <div class="card-header">
+          <div>
+            <div style="font-size: 11px; font-weight: 800; color: #D4AF37; text-transform: uppercase; letter-spacing: 0.08em;">Shift #3 &bull; Chronic Longitudinal Care</div>
+            <div class="card-title">3. G2211 Sunsets: Modifiers B1 (+16%) and B2 (+32%) Unlock Legal Pay Raises</div>
+          </div>
+          <span class="status-final">🟢 Final Rule &bull; Law Jan 1, 2027</span>
+        </div>
+        <p style="font-size: 14.5px; color: var(--slate-300);">
+          CMS is retiring HCPCS add-on code G2211 and transitioning to <strong>Modifiers B1 and B2</strong>, which increase associated E/M base reimbursements by <strong>16% and 32% respectively</strong> for qualifying focal and longitudinal ongoing care relationships.
+        </p>
+        <div class="plain-box">
+          <div class="plain-label">The Plain English Translation:</div>
+          Most doctors have no idea this change happened. If your clinic treats chronic conditions (diabetes, arthritis, cardiology, persistent pain) and you establish a continuous care relationship, you can legally increase your office visit revenue by up to 32% by appending the new B1/B2 modifiers. But if your billers keep submitting old G2211 codes, Medicare will reject the claims.
+        </div>
+        <div class="solution-box">
+          <strong>🛡️ The Vance &amp; Calder Operational Shield:</strong> Clinical Coder Pro™ automatically detects longitudinal chronic care patterns and appends the proper B1 or B2 modifier add-on, unlocking thousands of dollars in compliant new revenue every month.
+        </div>
+      </div>
+
+      <!-- Shift 4 -->
+      <div class="briefing-card">
+        <div class="card-header">
+          <div>
+            <div style="font-size: 11px; font-weight: 800; color: #D4AF37; text-transform: uppercase; letter-spacing: 0.08em;">Shift #4 &bull; HHS Office of Inspector General (OIG) Crackdown</div>
+            <div class="card-title">4. The $2.2 Billion Sepsis Recoupment Trap: Clinical Validation is Law</div>
+          </div>
+          <span class="status-audit">🔴 Active OIG Recoupment &bull; Federal Audit Target</span>
+        </div>
+        <p style="font-size: 14.5px; color: var(--slate-300);">
+          A nationwide HHS OIG investigation revealed that Medicare overpaid <strong>$2.2 Billion in hospital and provider sepsis claims</strong> because billing staff coded Sepsis (A41.9) based on mild systemic fever/vital signs without substantiated <strong>acute organ dysfunction</strong> (Sepsis-3 criteria).
+        </p>
+        <div class="plain-box">
+          <div class="plain-label">The Plain English Translation:</div>
+          If a patient comes in with a severe infection, high fever, and racing heart, but their kidneys, lungs, and blood pressure are stable, writing "Sepsis" on the billing form is considered illegal upcoding by federal auditors. The feds are clawing back billions from providers who coded sepsis without laboratory proof of acute organ failure.
+        </div>
+        <div class="solution-box">
+          <strong>🛡️ The Vance &amp; Calder Operational Shield:</strong> Clinical Coder Pro™ hardcodes the OIG Sepsis-3 Guard into RAM. If acute organ failure (elevated creatinine, septic shock, hypoxemia) is absent, the engine safely downcodes to localized infection (e.g. L03.115 Cellulitis) + SIRS (R65.10)—insulating the practice from False Claims Act audits.
+        </div>
+      </div>
+
+      <!-- Shift 5 -->
+      <div class="briefing-card">
+        <div class="card-header">
+          <div>
+            <div style="font-size: 11px; font-weight: 800; color: #D4AF37; text-transform: uppercase; letter-spacing: 0.08em;">Shift #5 &bull; The Great Outpatient Surgical Migration</div>
+            <div class="card-title">5. ASC Expansion: +618 New Surgical Codes Moved to Outpatient Centers</div>
+          </div>
+          <span class="status-final">🟢 Final Rule &bull; Law Jan 1, 2027</span>
+        </div>
+        <p style="font-size: 14.5px; color: var(--slate-300);">
+          CMS added <strong>618 surgical procedures to the Ambulatory Surgical Center (ASC) Covered Procedures List</strong> and removed <strong>637 procedures from the hospital Inpatient Only (IPO) list</strong>, accelerating the migration of complex surgical care outside hospital walls.
+        </p>
+        <div class="plain-box">
+          <div class="plain-label">The Plain English Translation:</div>
+          Surgeries that previously had to be done inside expensive hospital operating rooms can now be performed in independent surgery centers. Independent surgeons in orthopedics, ENT, spine, and vascular care can perform these cases in their own facilities and keep the lucrative facility fees rather than handing them over to hospital monopolies.
+        </div>
+        <div class="solution-box">
+          <strong>🛡️ The Vance &amp; Calder Operational Shield:</strong> Our surgical coding module pre-screens operative notes against ASC covered procedure criteria and medical necessity rules, allowing independent surgical groups to capture facility revenue with zero billing drag.
+        </div>
+      </div>
+
+      <!-- Shift 6 -->
+      <div class="briefing-card">
+        <div class="card-header">
+          <div>
+            <div style="font-size: 11px; font-weight: 800; color: #D4AF37; text-transform: uppercase; letter-spacing: 0.08em;">Shift #6 &bull; Medicare Secondary Payer (MSP) Act</div>
+            <div class="card-title">6. The $1.28 Billion Workers' Comp Set-Aside (WCMSA) Chokehold</div>
+          </div>
+          <span class="status-final">🟢 Active Federal Law &bull; 42 U.S.C. &sect; 1395y(b)</span>
+        </div>
+        <p style="font-size: 14.5px; color: var(--slate-300);">
+          In 2026, CMS approved <strong>$1.289 Billion in Workers' Compensation Medicare Set-Asides</strong> (averaging $82,681 per case, with $66,422 strictly earmarked for future medical treatment), enforcing strict secondary payer rules before Medicare will pay a single penny.
+        </p>
+        <div class="plain-box">
+          <div class="plain-label">The Plain English Translation:</div>
+          When an injured worker with a settled claim comes to an orthopedic or pain clinic and hands the front desk their Medicare card, billing Medicare primary causes an immediate freeze. Medicare’s database flags the open $66,000 WCMSA account and denies payment. Clinics that don't know how to bill the Set-Aside administrator wait 4 to 6 months with zero cash.
+        </div>
+        <div class="solution-box">
+          <strong>🛡️ The Vance &amp; Calder Operational Shield:</strong> Clinical Coder Pro™ automatically detects work-related trauma and occupational diagnosis codes, routing claims with proper Coordination of Benefits (COB) and Occurrence Code telemetry directly to the primary set-aside account.
+        </div>
+      </div>
+
+      <!-- Shift 7 -->
+      <div class="briefing-card">
+        <div class="card-header">
+          <div>
+            <div style="font-size: 11px; font-weight: 800; color: #D4AF37; text-transform: uppercase; letter-spacing: 0.08em;">Shift #7 &bull; Federal AI Enforcement &bull; CMS Center for Program Integrity</div>
+            <div class="card-title">7. The Federal AI Surveillance Grid: CMS Deploys 300+ Automated Models to Freeze Cash Flow Before Payment</div>
+          </div>
+          <span class="status-audit">🔴 Active Federal AI Enforcement &bull; Pre-Payment Holds</span>
+        </div>
+        <p style="font-size: 14.5px; color: var(--slate-300);">
+          Leadership at the <strong>CMS Center for Program Integrity (CPI)</strong> has confirmed the active deployment of <strong>over 300 automated artificial intelligence and predictive data models</strong> continuously scanning provider billing patterns across Medicare and Medicaid. As confirmed by agency leadership: <em>"We don't want to let the money out the door while we're investigating."</em>
+        </p>
+        <div class="plain-box">
+          <div class="plain-label">The Plain English Translation (What it Means for Your Wallet):</div>
+          The era of "pay and chase" is officially over. The federal government is no longer paying claims first and auditing later—they are running 300 automated AI models to halt your reimbursement <strong>before the funds ever hit your clinic's operating account</strong>. If your billing staff or outsourced agency submits claims with documentation discrepancies, modifier anomalies, or unvalidated coding patterns, CMS's algorithms freeze your cash flow instantly without prior warning. Independent practices attempting to defend their revenue with manual billing clerks or cheap offshore clearinghouses are bringing a butter knife to an AI laser fight.
+        </div>
+        <div class="solution-box">
+          <strong>🛡️ The Vance &amp; Calder Operational Shield:</strong> Clinical Coder Pro™ provides independent practices with their own sovereign, in-house AI defensive shield. Operating 100% in local volatile RAM with zero cloud exposure, the engine pre-audits 100% of encounters against federal LCD/NCD rules, NCCI edits, and coding compliance standards <em>before</em> claims leave your facility—guaranteeing your submissions survive CMS's 300 surveillance models cleanly on day one.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- The 3 Action Steps CTA -->
+    <section class="cta-banner">
+      <div style="font-size: 12px; font-weight: 800; color: #D4AF37; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px;">The 30-Day Solvency Window</div>
+      <h2 style="font-size: 28px; font-weight: 900; color: #FFFFFF; margin-bottom: 14px;">January 1st is 31 Days Away. Is Your Practice Fortified?</h2>
+      <p style="color: var(--slate-200); font-size: 16px; max-width: 780px; margin: 0 auto 28px; line-height: 1.6;">
+        To ensure our valley’s independent medical practices do not get blindsided by incoming 2027 fee cuts and automated payer denial algorithms, Vance &amp; Calder is providing <strong>unrestricted 30-day access to Clinical Coder Pro™ at zero cost and zero obligation.</strong>
+      </p>
+      <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+        <a href="/clinical-coder.html" class="btn-gold" style="padding: 14px 28px; font-size: 14px;">
+          🛡️ Activate Your 30-Day Practice License
+        </a>
+        <button type="button" onclick="window.print()" class="btn-outline" style="padding: 14px 24px; font-size: 14px;">
+          🖨️ Print Executive Dossier (PDF)
+        </button>
+      </div>
+      <div style="font-size: 11.5px; color: var(--slate-400); margin-top: 18px;">
+        100% Volatile Local RAM Compute &bull; Zero Cloud PHI Storage &bull; NCCI Column 1/2 Verified &bull; Vance &amp; Calder Advisory Group LLC
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
